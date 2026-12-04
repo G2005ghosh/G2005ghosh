@@ -1,195 +1,154 @@
-<!-- HEADER -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=210&section=header&text=Soubhadra%20Ghosh&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=17&descAlignY=60" width="100%" alt="Soubhadra Ghosh profile header"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Soubhadra%20Ghosh&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Soubhadra Ghosh Profile Banner"/>
 
-<h1 align="center">Hi, I'm Soubhadra Ghosh 👋</h1>
+<a href="https://github.com/G2005ghosh">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Soubhadra+Ghosh+%F0%9F%91%8B;Full-Stack+Developer+%7C+CS+Undergrad;Exploring+AI%2C+ML%2C+Deep+Learning+%26+GenAI;300%2B+DSA+Problems+Solved" alt="Typing Introduction"/>
+</a>
 
-<h3 align="center">Full-Stack Developer | Computer Science Student | AI & ML Enthusiast</h3>
-
-<p align="center">
-  I enjoy building practical applications, exploring new technologies, and turning ideas into useful software.
-</p>
-
-<p align="center">
-  <a href="https://github.com/G2005ghosh">
-    <img src="https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=flat&logo=github" alt="GitHub"/>
+<p>
+  <a href="https://github.com/G2005ghosh?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
   </a>
   <a href="mailto:soubhadraindia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <img src="https://img.shields.io/badge/Projects-5-blue?style=flat" alt="Projects"/>
+  <img src="https://img.shields.io/badge/Featured%20Projects-5-06b6d4?style=for-the-badge" alt="Projects"/>
+  <img src="https://komarev.com/ghpvc/?username=G2005ghosh&label=Profile%20Views&color=0f172a&style=for-the-badge" alt="Profile Views"/>
 </p>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student at **Aditya College of Engineering & Technology**, with an interest in full-stack development, artificial intelligence, and machine learning.
+Hello! I'm **Soubhadra Ghosh** (`@G2005ghosh`), a Computer Science and Engineering undergraduate at **Aditya College of Engineering & Technology** (2023–2027) based in **Andhra Pradesh, India**. I enjoy learning by building—turning ideas into practical, full-stack web applications and intelligent AI-driven solutions.
 
-I like learning by building. From interactive web applications to AI-based solutions, I enjoy working on projects that solve real-world problems and help me improve my technical skills.
+- 🎓 **Education:** Pursuing B.Tech in Computer Science and Engineering (2023–2027).
+- 💻 **Core Focus:** Full-Stack Web Development, Artificial Intelligence, Machine Learning, and Deep Learning.
+- 🧠 **Problem Solving:** Solved **300+ coding problems** across CodeChef, HackerRank, and LeetCode.
+- 📊 **Research Interests:** Time-series forecasting, financial-news sentiment analysis, LLMs, and RAG.
+- 🌱 **Currently Learning:** Advanced DSA in C++, Generative AI architectures, and scalable system design.
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering (2023–2027).
-- 💻 Interested in Full-Stack Development and AI/ML.
-- 🚀 Enjoy building practical projects and exploring new technologies.
-- 🧠 Solved 300+ coding problems across programming platforms.
-- 🌱 Currently improving my DSA, Deep Learning, and Generative AI skills.
-- 📍 Andhra Pradesh, India.
+---
 
-## 🛠️ Technical Skills
+## 🧰 Technical Skills
 
-Here are the technologies and tools I've worked with:
+<div align="center">
 
-### Programming Languages
+| Category | Tech Stack |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **Databases & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| **AI / ML & Data** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) `LSTM` `GRU` `ARIMA` `ARIMAX` `Sentiment Analysis` |
+| **Tools & Cloud** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) `OOP` `IAM` `API Gateway` `HTTPS` |
 
-`Python` `Java` `JavaScript` `TypeScript` `Dart` `C++`
-
-### Frontend Development
-
-`HTML` `CSS` `React.js` `Next.js` `Tailwind CSS` `Flutter` `Leaflet` `react-konva`
-
-### Backend Development
-
-`Node.js` `Express.js` `FastAPI`
-
-### Databases & ORM
-
-`PostgreSQL` `MongoDB` `Supabase` `Prisma`
-
-### AI, Machine Learning & Data Science
-
-`LSTM` `GRU` `ARIMA` `ARIMAX` `Time-Series Forecasting` `Sentiment Analysis`
-
-### Tools & Concepts
-
-`Git` `GitHub` `VS Code` `Object-Oriented Programming` `IAM` `API Gateway` `HTTPS`
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. SolarX – Solar Design & Project Management Platform
+### 1. ☀️ SolarX — Solar Design & Project Management Platform
+A web-based platform designed to simplify rooftop solar planning and end-to-end project management.
+- **Key Features:** Interactive visual rooftop drawing interface (`react-konva`), automated solar panel count, system capacity, yearly energy generation, and bill-savings calculator, role-based workflows (customers, installers, engineers, admins), and a structured 14-stage project pipeline.
+- **Tech Stack:** `Next.js` `TypeScript` `Tailwind CSS` `Express.js` `Supabase` `PostgreSQL` `react-konva`
 
-A web-based platform designed to simplify rooftop solar planning and project management.
+### 2. 📈 SMART — Stock Market Analysis and Research with Time-Series Forecasting
+An intelligent stock-market analysis platform that combines historical price patterns with financial-news sentiment to forecast market trends.
+- **Key Features:** Implements deep-learning (**LSTM**, **GRU**) and statistical (**ARIMA**, **ARIMAX**) models, classifies financial news sentiment (*positive, negative, neutral*), evaluates models using **MAE, RMSE, and MAPE**, and visualizes actual vs. predicted prices in an interactive dashboard.
+- **Tech Stack:** `Python` `LSTM` `GRU` `ARIMA` `ARIMAX` `Time-Series Forecasting` `NLP Sentiment Analysis`
 
-**Key Features**
+### 3. 🌍 Eco-Tracker — Public Property Damage Reporting System
+A civic-tech web application enabling citizens to report public infrastructure damage with geolocation tagging.
+- **Key Features:** Geolocation-tagged complaint submission, interactive incident map powered by Leaflet, and a RESTful backend API for incident tracking.
+- **Tech Stack:** `React.js` `Python` `FastAPI` `Leaflet`
 
-- Interactive rooftop design using a visual drawing interface.
-- Calculates solar panel count, system capacity, estimated yearly energy generation, and bill savings.
-- Separate workflows for customers, installers, administrators, and engineers.
-- Includes a structured 14-stage project workflow.
+### 4. 🎉 AI-Powered Event Management Platform
+An intelligent planning assistant that streamlines event organization with AI-driven recommendations.
+- **Key Features:** AI suggestions for venues, themes, decor, and catering; integrated budget planner, guest manager, scheduling dashboard, and conversational chatbot support.
+- **Tech Stack:** `Next.js` `React.js` `Tailwind CSS` `PostgreSQL` `Prisma`
 
-**Technologies:** Next.js, TypeScript, Tailwind CSS, Express.js, Supabase, PostgreSQL, react-konva.
+### 5. 🖥️ AI-Driven Server Monitoring Dashboard
+A cross-platform monitoring solution for real-time server health tracking and automated incident remediation.
+- **Key Features:** Live server metrics and log streaming, AI-assisted root-cause diagnostics, automated service restart workflows, and responsive UI across mobile, tablet, and desktop.
+- **Tech Stack:** `Flutter` `Dart` `IAM` `API Gateway` `HTTPS`
 
-### 2. SMART – Stock Market Analysis and Research with Time-Series Forecasting
-
-An intelligent stock market analysis project that uses historical market data and financial news to study and forecast stock prices.
-
-**Key Features**
-
-- Uses LSTM and GRU deep learning models.
-- Implements ARIMA and ARIMAX statistical forecasting models.
-- Performs financial news sentiment analysis (positive, negative, and neutral).
-- Compares model performance using MAE, RMSE, and MAPE.
-- Dashboard for actual prices, predicted prices, news sentiment, and model performance.
-
-**Technologies:** Python, LSTM, GRU, ARIMA, ARIMAX, Time-Series Forecasting, Sentiment Analysis.
-
-### 3. Eco-Tracker – Public Property Damage Reporting System
-
-A web application that helps users report public property damage with location-based information.
-
-**Key Features**
-
-- Submit complaints with relevant details.
-- Capture and display location information.
-- Interactive map for viewing reported incidents.
-- Backend API for handling complaint data.
-
-**Technologies:** React.js, Python, FastAPI, Leaflet.
-
-### 4. AI-Powered Event Management Platform
-
-A platform designed to make event planning easier with AI-assisted recommendations.
-
-**Key Features**
-
-- AI-based suggestions for venues, themes, decorations, and catering.
-- Budget planning and guest management.
-- Event scheduling and management dashboard.
-- Chatbot assistance for event-related queries.
-
-**Technologies:** Next.js, React.js, Tailwind CSS, PostgreSQL, Prisma.
-
-### 5. AI-Driven Server Monitoring Dashboard
-
-A monitoring solution designed to help users track server health and manage issues through a dashboard.
-
-**Key Features**
-
-- Displays live server status and logs.
-- AI-assisted analysis to identify possible root causes.
-- Supports automatic service restart workflows.
-- Designed for mobile, tablet, and desktop interfaces.
-
-**Technologies:** Flutter, Dart, IAM, API Gateway, HTTPS.
+<div align="center">
+  <a href="https://github.com/G2005ghosh?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-Open%20GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories"/>
+  </a>
+</div>
 
 ---
 
-## 💼 Experience
+## 💼 Experience & Education
 
-### Full Stack Development Intern
+### 💼 Experience
+**Full Stack Development Intern** — *Nector Infotel Solution Private Limited*  
+`May 2026 – July 2026` | *Chhattisgarh, India*
+- Engineered and contributed to a full-stack survey data collection platform.
+- Gained hands-on experience in end-to-end application development, API integration, and production workflows.
 
-**Nector Infotel Solution Private Limited**  
-*May 2026 – July 2026 | Chhattisgarh, India*
-
-- Worked on developing a survey data collection tool.
-- Gained practical experience in full-stack development.
-- Improved my understanding of application development and real-world project workflows.
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology – Computer Science and Engineering**  
-Aditya College of Engineering & Technology  
-*August 2023 – Expected 2027*
+### 🎓 Education
+**Bachelor of Technology (B.Tech) in Computer Science and Engineering**  
+*Aditya College of Engineering & Technology* | `August 2023 – Expected 2027`
 
 ---
 
 ## 🏆 Achievements & Activities
 
-- Solved **300+ coding problems** across CodeChef, HackerRank, and LeetCode.
-- Secured **2nd place** in an EDC presentation.
-- Participated in a hackathon at Amaravati Quantum Valley.
-- Participated in Veda College Fest.
-- Developed a webpage for the VEDA Tech Fest web design event.
+- 🧠 **Competitive Programming:** Solved **300+ coding problems** across CodeChef, HackerRank, and LeetCode.
+- 🥈 **EDC Presentation:** Secured **2nd Place** in the Entrepreneurship Development Cell (EDC) presentation.
+- ⚡ **Hackathon:** Participated in the hackathon at **Amaravati Quantum Valley**.
+- 🌐 **Web Development & Campus Tech:** Built the official event webpage for the **VEDA Tech Fest** web design event and actively participated in Veda College Fest.
 
 ---
 
-## 📚 Currently Learning
+## 📊 GitHub & Coding Activity
 
-- Data Structures and Algorithms using C++.
-- Deep Learning and Generative AI.
-- Large Language Models (LLMs).
-- Retrieval-Augmented Generation (RAG).
+<div align="center">
+
+<a href="https://github.com/G2005ghosh">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=G2005ghosh&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/G2005ghosh">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=G2005ghosh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</a>
+
+<br/>
+
+<!-- Live Streak Widget (Currently tracking: 19 Total Contributions | 2-Day Current Streak | 2-Day Longest Streak) -->
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=G2005ghosh&theme=tokyonight&hide_border=true" alt="GitHub streak: 19 Total Contributions, 2-day Current Streak, 2-day Longest Streak"/>
+</a>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=G2005ghosh&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph"/>
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning from others, and exploring opportunities to work on meaningful projects.
+Want to collaborate on full-stack applications, AI/ML research, or discuss software engineering? Feel free to reach out!
 
-<p align="center">
-  <a href="https://github.com/G2005ghosh">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:soubhadraindia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
-</p>
+<a href="https://github.com/G2005ghosh">
+  <img src="https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:soubhadraindia@gmail.com">
+  <img src="https://img.shields.io/badge/Email-soubhadraindia%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+### *“Learn continuously. Build consistently. Make an impact.”* ⭐
+
+</div>
