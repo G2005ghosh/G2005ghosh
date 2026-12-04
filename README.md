@@ -1,137 +1,147 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=200&section=header&text=Soubhadra%20Ghosh&fontSize=46&fontColor=ffffff&animation=fadeIn" width="100%" alt="Soubhadra Ghosh">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=G2005ghosh&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Student%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Profile banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=450&lines=Final-year+B.Tech+CSE+Student;Full-Stack+Development;AI+and+Machine+Learning;5+Projects+to+Explore" alt="Final-year B.Tech CSE student: full-stack development, AI and machine learning">
+<a href="https://github.com/G2005ghosh">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Learning+%7C+Building+%7C+Improving;Exploring+AI%2C+ML+and+Software+Development" alt="Typing introduction"/>
+</a>
 
-![Projects](https://img.shields.io/badge/Projects-5-1d4ed8?style=for-the-badge) ![Problems solved](https://img.shields.io/badge/Problems_Solved-300%2B-047857?style=for-the-badge) ![Internship](https://img.shields.io/badge/Full--Stack-Intern_2026-7e22ce?style=for-the-badge)
+<p>
+  <a href="https://github.com/G2005ghosh?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+  <a href="https://github.com/G2005ghosh"><img src="https://img.shields.io/badge/Visit-GitHub%20Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+</p>
 
 </div>
 
-📍 Surampalem, Andhra Pradesh · ✉️ [soubhadraindia@gmail.com](mailto:soubhadraindia@gmail.com)
+---
 
-## About Me
+## 👋 About Me
 
-I study Computer Science and Engineering at Aditya College of Engineering & Technology, graduating in 2027. I like building applications around real problems, from reporting damaged public property to planning a rooftop solar system.
+Hello! I'm **G2005ghosh**, a student developer interested in building practical software and exploring emerging technologies.
 
-I completed a full-stack development internship and have solved 300+ coding problems on CodeChef, HackerRank and LeetCode. I'm interested in **software development and AI/ML opportunities** where I can contribute and keep learning.
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning and Generative AI**.
+- 💻 Practising **Data Structures and Algorithms using C++**.
+- 📊 Exploring time-series forecasting and financial-news sentiment analysis.
+- 🧠 Learning how to turn concepts into useful, real-world applications.
+- 🚀 I enjoy experimenting, building projects and continuously improving my skills.
 
-## Technical Skills
+---
 
-| Area | Skills |
-|:--|:--|
-| **Languages** | Python, Java, JavaScript, TypeScript, Dart, C++ |
-| **Frontend & Mobile** | HTML, CSS, React, Next.js, Tailwind CSS, Flutter, Leaflet, react-konva |
-| **Backend** | Node.js, Express.js, FastAPI |
-| **Databases** | PostgreSQL, MongoDB, Supabase, Prisma (ORM) |
-| **AI, ML & Data** | LSTM, GRU, ARIMA, ARIMAX, time-series forecasting, sentiment analysis |
-| **Tools & Other** | Git, GitHub, Visual Studio Code, OOP, IAM, API Gateway, HTTPS |
+## 🧰 Technology & Learning
 
-## Featured Projects
+<div align="center">
 
-**5 projects** · Full-stack web · AI & ML · Mobile and desktop
+| Programming | AI & Data | Tools |
+|:--:|:--:|:--:|
+| <img src="https://skillicons.dev/icons?i=cpp,python,js" alt="C++, Python, JavaScript"/> | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" alt="TensorFlow, PyTorch, scikit-learn"/> | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/> |
 
-| # | Project | Focus |
-|:-:|:--|:--|
-| 1 | **SolarX** | Solar design and project management |
-| 2 | **SMART** | Stock analysis and time-series forecasting |
-| 3 | **Eco-Tracker** | Public property damage reporting |
-| 4 | **Event Management** | AI-powered event planning platform |
-| 5 | **Server Dashboard** | AI-driven monitoring and log analysis |
+</div>
 
-### SolarX: Solar Design and Project Management
+**Areas I'm exploring**
+- C++ and problem solving
+- Machine Learning and Deep Learning
+- Generative AI and Large Language Models
+- Natural Language Processing and sentiment analysis
+- Statistical and deep-learning time-series forecasting
 
-☀️ **Project 1 of 5**
+---
 
-![Next.js](https://img.shields.io/badge/Next.js-c2410c?style=for-the-badge) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=for-the-badge) ![Express](https://img.shields.io/badge/Express-c2410c?style=for-the-badge) ![Supabase](https://img.shields.io/badge/Supabase-c2410c?style=for-the-badge)
+## 🚀 Featured Project
 
-Customers design a solar system for their own roof, and a solar business manages the project from enquiry to commissioning.
-- Site designer that estimates panel count, system size, yearly units and bill savings
-- Customer, installer, admin and engineer roles across a 14-stage project workflow
+### 📈 SMART — Stock Market Analysis and Research with Time-Series Forecasting
 
-**Built with:** Next.js, TypeScript, Tailwind CSS, Express, Supabase (PostgreSQL), react-konva
-<!-- When public: [View repository](https://github.com/G2005ghosh/Solar-Project) -->
+SMART is a stock-market analysis project focused on predicting future stock prices by analyzing historical market data and financial news.
 
-### SMART: Stock Market Analysis and Research with Time-Series Forecasting
+**Key components**
+- Historical stock-market data analysis.
+- Time-series forecasting using four models:
+  - **LSTM** — deep-learning model for sequential data.
+  - **GRU** — gated recurrent neural network for sequence modelling.
+  - **ARIMA** — statistical time-series forecasting model.
+  - **ARIMAX** — ARIMA with external explanatory variables.
+- Financial-news sentiment analysis to classify news as **positive, negative or neutral**.
 
-📈 **Project 2 of 5**
+**Project goal:** Explore how historical price patterns and financial-news sentiment can contribute to stock-market analysis and forecasting.
 
-![LSTM](https://img.shields.io/badge/LSTM-1d4ed8?style=for-the-badge) ![GRU](https://img.shields.io/badge/GRU-1d4ed8?style=for-the-badge) ![ARIMA](https://img.shields.io/badge/ARIMA-1d4ed8?style=for-the-badge) ![ARIMAX](https://img.shields.io/badge/ARIMAX-1d4ed8?style=for-the-badge)
+> Add the SMART repository URL here when it is available: `SMART_REPOSITORY_URL`
 
-Studies historical market data and financial news for stock price forecasting.
-- Forecasting with LSTM, GRU, ARIMA and ARIMAX
-- Financial-news sentiment analysis
+---
 
-<!-- Add the repository link here when public -->
+## 🗂️ My GitHub Projects
 
-### Eco-Tracker: Public Property Damage Reporting
+I keep my project work and experiments in my public repositories. Visit the repository page to explore the complete and up-to-date list:
 
-🌿 **Project 3 of 5**
+<div align="center">
 
-![React](https://img.shields.io/badge/React-047857?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-047857?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-047857?style=for-the-badge) ![Leaflet](https://img.shields.io/badge/Leaflet-047857?style=for-the-badge)
+<a href="https://github.com/G2005ghosh?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-Open%20GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories"/>
+</a>
 
-A web application where citizens report damaged public property for government review.
-- Complaint submission with location details
-- Reported locations shown on an interactive map
+</div>
 
-**Built with:** React, FastAPI (Python), Leaflet
-<!-- When public: [View repository](https://github.com/G2005ghosh/Eco-Tracker) -->
-
-### AI-Powered Event Management
-
-📅 **Project 4 of 5**
-
-![Next.js](https://img.shields.io/badge/Next.js-7e22ce?style=for-the-badge) ![React](https://img.shields.io/badge/React-7e22ce?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7e22ce?style=for-the-badge) ![Prisma](https://img.shields.io/badge/Prisma-7e22ce?style=for-the-badge)
-
-A platform for planning, organizing and managing events.
-- Recommendations for venues, themes, decor, catering and budget
-- Guest management, scheduling, a live dashboard and an AI assistant chatbot
-
-**Built with:** Next.js, React, Tailwind CSS, PostgreSQL, Prisma
-<!-- When public: [View repository](https://github.com/G2005ghosh/Event-Management) -->
-
-### AI-Driven Server Monitoring Dashboard
-
-🖥️ **Project 5 of 5**
-
-![Flutter](https://img.shields.io/badge/Flutter-0e7490?style=for-the-badge) ![Dart](https://img.shields.io/badge/Dart-0e7490?style=for-the-badge) ![API Gateway](https://img.shields.io/badge/API%20Gateway-0e7490?style=for-the-badge) ![IAM](https://img.shields.io/badge/IAM-0e7490?style=for-the-badge)
-
-A dashboard for mobile, tablet and desktop showing live server status, logs and AI insights.
-- AI-driven root-cause analysis on logs, with automatic service restarts
-- Access secured with IAM, API Gateway and HTTPS
-
-**Built with:** Flutter, Dart
-
-## Experience
-
-**Full Stack Development Intern**, Nector Infotel Solution Private Limited
-*May 2026 – July 2026 · Chhattisgarh*
-- Worked on building a survey data collection tool
-
-## Education
-
-**B.Tech in Computer Science and Engineering**, Aditya College of Engineering & Technology
-*August 2023 – 2027 (expected) · Andhra Pradesh*
-
-## Achievements and Activities
-
-- Solved 300+ competitive programming problems
-- Won 2nd place for a presentation at an EDC event
-- Participated in a hackathon at Amaravati Quantum Valley and in Veda College Fest
-- Created a web page for the VEDA Tech Fest web design event
-
-## Currently Learning
-
-- Data Structures and Algorithms in C++
-- Deep Learning and Generative AI
-- Large Language Models and Retrieval-Augmented Generation (RAG)
-
-## Connect With Me
-
-[Email](mailto:soubhadraindia@gmail.com) · [GitHub](https://github.com/G2005ghosh)
-
-<!-- Add when ready:
-· [LinkedIn](YOUR_LINKEDIN_URL) · [CodeChef](YOUR_CODECHEF_URL) · [Resume](YOUR_RESUME_URL)
+<!--
+Once the repository list is available, add individual project cards here.
+For each project, include:
+- Repository name and link
+- One-line description based on its README
+- Main technologies actually used
+- Demo link, if available
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=100&section=footer" width="100%" alt="">
+---
+
+## 📚 Currently Learning
+
+- Strengthening DSA fundamentals with C++.
+- Understanding ML and DL algorithms and their applications.
+- Exploring Generative AI, LLMs and RAG.
+- Building practical AI-powered applications.
+- Improving software development and project-building skills.
+
+---
+
+## 📊 GitHub Snapshot
+
+<div align="center">
+
+<a href="https://github.com/G2005ghosh">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=G2005ghosh&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/G2005ghosh">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G2005ghosh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</a>
+
+<br/>
+
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=G2005ghosh&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</a>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=G2005ghosh&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph"/>
+
+</div>
+
+---
+
+## 🤝 Connect
+
+Want to discuss technology, AI, software development or project ideas? Feel free to connect through GitHub.
+
+<div align="center">
+
+<a href="https://github.com/G2005ghosh">
+  <img src="https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+<a href="https://github.com/G2005ghosh?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-2563eb?style=for-the-badge&logo=github" alt="Repositories"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=G2005ghosh&label=Profile%20Views&color=2563eb&style=flat" alt="Profile views"/>
+
+### “Learn continuously. Build consistently. Make an impact.”
+
+</div>
