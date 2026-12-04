@@ -122,7 +122,7 @@ A cross-platform monitoring solution for real-time server health tracking and au
 <br/>
 
 <!-- Live Streak Widget (Currently tracking: 19 Total Contributions | 2-Day Current Streak | 2-Day Longest Streak) -->
-<a href="https://git.io/streak-stats">
+<a href="https://github.com/G2005ghosh">
   <img src="https://streak-stats.demolab.com?user=G2005ghosh&theme=tokyonight&hide_border=true" alt="GitHub streak: 19 Total Contributions, 2-day Current Streak, 2-day Longest Streak"/>
 </a>
 
