@@ -113,17 +113,10 @@ A cross-platform monitoring solution for real-time server health tracking and au
 <div align="center">
 
 <a href="https://github.com/G2005ghosh">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=G2005ghosh&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="170" src="./profile/stats.svg" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/G2005ghosh">
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=G2005ghosh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</a>
-
-<br/>
-
-<!-- Live Streak Widget (Currently tracking: 19 Total Contributions | 2-Day Current Streak | 2-Day Longest Streak) -->
-<a href="https://github.com/G2005ghosh">
-  <img src="https://streak-stats.demolab.com?user=G2005ghosh&theme=tokyonight&hide_border=true" alt="GitHub streak: 19 Total Contributions, 2-day Current Streak, 2-day Longest Streak"/>
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages"/>
 </a>
 
 <br/>
