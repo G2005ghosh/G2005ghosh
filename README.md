@@ -109,19 +109,30 @@ A cross-platform monitoring solution for real-time server health tracking and au
 
 ---
 
-## 📊 GitHub & Coding Metrics
+## 📊 GitHub & Coding Activity
 
 <div align="center">
 
-<!-- Native GitHub Badges powered by Shields.io (Never goes offline) -->
 <p>
-  <img src="https://img.shields.io/github/followers/G2005ghosh?label=Followers&style=for-the-badge&color=2563eb&logo=github" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/G2005ghosh?label=Total%20Stars&style=for-the-badge&color=06b6d4&logo=github" alt="Total Stars"/>
-  <img src="https://img.shields.io/badge/Public%20Repos-Active-10b981?style=for-the-badge&logo=github" alt="Repositories"/>
+  <a href="https://github.com/G2005ghosh?tab=followers">
+    <img src="https://img.shields.io/github/followers/G2005ghosh?label=Followers&style=for-the-badge&color=2563eb&logo=github" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/G2005ghosh?tab=repositories">
+    <img src="https://img.shields.io/github/stars/G2005ghosh?label=Total%20Stars&style=for-the-badge&color=06b6d4&logo=github" alt="Total Stars"/>
+  </a>
+  <img src="https://img.shields.io/badge/DSA%20Solved-300%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white" alt="300+ DSA Problems Solved"/>
+  <img src="https://komarev.com/ghpvc/?username=G2005ghosh&label=Profile%20Views&color=0f172a&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<!-- Self-Hosted SVGs: Only uncomment the 2 lines below AFTER your GitHub Action creates profile/stats.svg and profile/top-langs.svg -->
+<br/>
+
+<a href="https://github.com/G2005ghosh">
+  <img src="https://streak-stats.demolab.com?user=G2005ghosh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</a>
+
+<!-- Uncomment the lines below AFTER your GitHub Action commits profile/stats.svg and profile/top-langs.svg -->
 <!--
+<br/><br/>
 <a href="https://github.com/G2005ghosh">
   <img height="170" src="./profile/stats.svg" alt="GitHub statistics"/>
 </a>
