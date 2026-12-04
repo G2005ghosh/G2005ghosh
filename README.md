@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Soubhadra%20Ghosh&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Soubhadra Ghosh Profile Banner"/>
+# 👋 Hi, I'm Soubhadra Ghosh
+### Full-Stack Developer | Computer Science Undergrad | AI & ML Enthusiast
 
 <a href="https://github.com/G2005ghosh">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Soubhadra+Ghosh+%F0%9F%91%8B;Full-Stack+Developer+%7C+CS+Undergrad;Exploring+AI%2C+ML%2C+Deep+Learning+%26+GenAI;300%2B+DSA+Problems+Solved" alt="Typing Introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Full-Stack+Web+Apps+%26+AI+Solutions;300%2B+DSA+Problems+Solved;Exploring+Deep+Learning%2C+LLMs+%26+RAG" alt="Typing Introduction"/>
 </a>
 
 <p>
@@ -14,7 +15,7 @@
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <img src="https://img.shields.io/badge/Featured%20Projects-5-06b6d4?style=for-the-badge" alt="Projects"/>
-  <img src="https://komarev.com/ghpvc/?username=G2005ghosh&label=Profile%20Views&color=0f172a&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/DSA%20Solved-300%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white" alt="300+ DSA Problems Solved"/>
 </p>
 
 </div>
@@ -108,20 +109,26 @@ A cross-platform monitoring solution for real-time server health tracking and au
 
 ---
 
-## 📊 GitHub & Coding Activity
+## 📊 GitHub & Coding Metrics
 
 <div align="center">
 
+<!-- Native GitHub Badges powered by Shields.io (Never goes offline) -->
+<p>
+  <img src="https://img.shields.io/github/followers/G2005ghosh?label=Followers&style=for-the-badge&color=2563eb&logo=github" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/G2005ghosh?label=Total%20Stars&style=for-the-badge&color=06b6d4&logo=github" alt="Total Stars"/>
+  <img src="https://img.shields.io/badge/Public%20Repos-Active-10b981?style=for-the-badge&logo=github" alt="Repositories"/>
+</p>
+
+<!-- Self-Hosted SVGs: Only uncomment the 2 lines below AFTER your GitHub Action creates profile/stats.svg and profile/top-langs.svg -->
+<!--
 <a href="https://github.com/G2005ghosh">
   <img height="170" src="./profile/stats.svg" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/G2005ghosh">
   <img height="170" src="./profile/top-langs.svg" alt="Top languages"/>
 </a>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=G2005ghosh&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph"/>
+-->
 
 </div>
 
