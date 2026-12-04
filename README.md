@@ -1,28 +1,26 @@
+<!-- HEADER -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=210&section=header&text=Soubhadra%20Ghosh&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=17&descAlignY=60" width="100%" alt="Soubhadra Ghosh profile header"/>
+</p>
 
-\<!-- HEADER -->
+<h1 align="center">Hi, I'm Soubhadra Ghosh 👋</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=210&section=header&text=Soubhadra%20Ghosh&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=17&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,50:1e3a8a,100:2563eb\&height=210\&section=header\&text=Soubhadra%20Ghosh\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&animation=twinkling\&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast\&descSize=17\&descAlignY=60)" width="100%" alt="Soubhadra Ghosh profile header"/>
-\</p>
+<h3 align="center">Full-Stack Developer | Computer Science Student | AI & ML Enthusiast</h3>
 
-\<h1 align="center">Hi, I'm Soubhadra Ghosh 👋\</h1>
+<p align="center">
+  I enjoy building practical applications, exploring new technologies, and turning ideas into useful software.
+</p>
 
-\<h3 align="center">Full-Stack Developer | Computer Science Student | AI & ML Enthusiast\</h3>
-
-\<p align="center">
-&#x20; I enjoy building practical applications, exploring new technologies, and turning ideas into useful software.
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/G2005ghosh](https://github.com/G2005ghosh)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=flat\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:soubhadraindia\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Projects-5-blue?style=flat](https://img.shields.io/badge/Projects-5-blue?style=flat)" alt="Projects"/>
-\</p>
+<p align="center">
+  <a href="https://github.com/G2005ghosh">
+    <img src="https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=flat&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:soubhadraindia@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://img.shields.io/badge/Projects-5-blue?style=flat" alt="Projects"/>
+</p>
 
 ---
 
@@ -143,7 +141,7 @@ A monitoring solution designed to help users track server health and manage issu
 
 ### Full Stack Development Intern
 
-**Nector Infotel Solution Private Limited**
+**Nector Infotel Solution Private Limited**  
 *May 2026 – July 2026 | Chhattisgarh, India*
 
 - Worked on developing a survey data collection tool.
@@ -154,8 +152,8 @@ A monitoring solution designed to help users track server health and manage issu
 
 ## 🎓 Education
 
-**Bachelor of Technology – Computer Science and Engineering**
-Aditya College of Engineering & Technology
+**Bachelor of Technology – Computer Science and Engineering**  
+Aditya College of Engineering & Technology  
 *August 2023 – Expected 2027*
 
 ---
@@ -179,28 +177,19 @@ Aditya College of Engineering & Technology
 
 ---
 
-## 📊 GitHub Snapshot
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=G2005ghosh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=G2005ghosh\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=G2005ghosh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=G2005ghosh\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most used programming languages"/> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=G2005ghosh&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=G2005ghosh\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub contribution streak"/> \</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, learning from others, and exploring opportunities to work on meaningful projects.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/G2005ghosh](https://github.com/G2005ghosh)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:soubhadraindia\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/G2005ghosh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:soubhadraindia@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! ⭐\</b>
-\</p>
-
+<p align="center">
+  <b>Thanks for visiting my profile! ⭐</b>
+</p>
