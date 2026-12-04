@@ -120,19 +120,14 @@ A cross-platform monitoring solution for real-time server health tracking and au
   <a href="https://github.com/G2005ghosh?tab=repositories">
     <img src="https://img.shields.io/github/stars/G2005ghosh?label=Total%20Stars&style=for-the-badge&color=06b6d4&logo=github" alt="Total Stars"/>
   </a>
+  <img src="https://img.shields.io/badge/Total%20Commits-200%2B-8b5cf6?style=for-the-badge&logo=git&logoColor=white" alt="200+ Total Commits"/>
   <img src="https://img.shields.io/badge/DSA%20Solved-300%2B-10b981?style=for-the-badge&logo=leetcode&logoColor=white" alt="300+ DSA Problems Solved"/>
   <img src="https://komarev.com/ghpvc/?username=G2005ghosh&label=Profile%20Views&color=0f172a&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<br/>
-
-<a href="https://github.com/G2005ghosh">
-  <img src="https://streak-stats.demolab.com?user=G2005ghosh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</a>
-
 <!-- Uncomment the lines below AFTER your GitHub Action commits profile/stats.svg and profile/top-langs.svg -->
 <!--
-<br/><br/>
+<br/>
 <a href="https://github.com/G2005ghosh">
   <img height="170" src="./profile/stats.svg" alt="GitHub statistics"/>
 </a>
