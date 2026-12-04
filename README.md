@@ -1,138 +1,167 @@
-<div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=200&section=header&text=Soubhadra%20Ghosh&fontSize=46&fontColor=ffffff&animation=fadeIn" width="100%" alt="Soubhadra Ghosh">
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=450&lines=Final-year+B.Tech+CSE+Student;Full-Stack+Development;AI+and+Machine+Learning;5+Projects+to+Explore" alt="Final-year B.Tech CSE student: full-stack development, AI and machine learning">
- 
-![Projects](https://img.shields.io/badge/Projects-5-1d4ed8?style=for-the-badge) ![Problems solved](https://img.shields.io/badge/Problems_Solved-300%2B-047857?style=for-the-badge) ![Internship](https://img.shields.io/badge/Full--Stack-Intern_2026-7e22ce?style=for-the-badge)
- 
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e3a8a,100:2563eb&height=220&section=header&text=Soubhadra%20Ghosh&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=17&descAlignY=60&descColor=dbeafe" width="100%" alt="Animated header - Soubhadra Ghosh" />
+
+### Building practical applications with code, creativity and curiosity.
+
+[![GitHub](https://img.shields.io/badge/GitHub-G2005ghosh-181717?style=flat&logo=github)](https://github.com/G2005ghosh)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-d14836?style=flat&logo=gmail&logoColor=white)](mailto:soubhadraindia@gmail.com)
+[![Projects](https://img.shields.io/badge/Projects-5-blue?style=flat)](#featured-projects)
+
 </div>
- 
-📍 Surampalem, Andhra Pradesh · ✉️ [soubhadraindia@gmail.com](mailto:soubhadraindia@gmail.com)
- 
-## About Me
- 
-I study Computer Science and Engineering at Aditya College of Engineering & Technology, graduating in 2027. I like building applications around real problems, from reporting damaged public property to planning a rooftop solar system.
- 
-I completed a full-stack development internship and have solved 300+ coding problems on CodeChef, HackerRank and LeetCode. I'm interested in **software development and AI/ML opportunities** where I can contribute and keep learning.
- 
-## Technical Skills
- 
-| Area | Skills |
+
+---
+
+## 👋 About Me
+
+Hi! I'm **Soubhadra Ghosh**, a final-year Computer Science and Engineering student at Aditya College of Engineering & Technology, graduating in 2027.
+
+I enjoy turning ideas into practical applications. My work spans full-stack web development, AI-powered applications, machine learning, and problem-solving.
+
+I've completed a full-stack development internship and solved 300+ coding problems across platforms like LeetCode, CodeChef, and HackerRank.
+
+I'm currently exploring opportunities in **Software Development, Full-Stack Development, and AI/ML**, where I can apply my skills, work on meaningful projects, and continue growing as a developer.
+
+- 🎓 B.Tech in Computer Science and Engineering (2023–2027)
+- 💻 Interested in Full-Stack Development and Artificial Intelligence
+- 🚀 Built 5 projects across web, mobile, and AI-based applications
+- 🧩 Solved 300+ programming problems
+- 📍 Andhra Pradesh, India
+
+## 🛠️ Technical Skills
+
+Here are the technologies and tools I've worked with.
+
+| Category | Technologies |
 |:--|:--|
-| **Languages** | Python, Java, JavaScript, TypeScript, Dart, C++ |
-| **Frontend & Mobile** | HTML, CSS, React, Next.js, Tailwind CSS, Flutter, Leaflet, react-konva |
-| **Backend** | Node.js, Express.js, FastAPI |
-| **Databases** | PostgreSQL, MongoDB, Supabase, Prisma (ORM) |
-| **AI, ML & Data** | LSTM, GRU, ARIMA, ARIMAX, time-series forecasting, sentiment analysis |
-| **Tools & Other** | Git, GitHub, Visual Studio Code, OOP, IAM, API Gateway, HTTPS |
- 
-## Featured Projects
- 
-**5 projects** · Full-stack web · AI & ML · Mobile and desktop
- 
-| # | Project | Focus |
-|:-:|:--|:--|
-| 1 | **SolarX** | Solar design and project management |
-| 2 | **SMART** | Stock analysis and time-series forecasting |
-| 3 | **Eco-Tracker** | Public property damage reporting |
-| 4 | **Event Management** | AI-powered event planning platform |
-| 5 | **Server Dashboard** | AI-driven monitoring and log analysis |
- 
-### SolarX: Solar Design and Project Management
- 
-☀️ **Project 1 of 5**
- 
-![Next.js](https://img.shields.io/badge/Next.js-c2410c?style=for-the-badge) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=for-the-badge) ![Express](https://img.shields.io/badge/Express-c2410c?style=for-the-badge) ![Supabase](https://img.shields.io/badge/Supabase-c2410c?style=for-the-badge)
- 
-Customers design a solar system for their own roof, and a solar business manages the project from enquiry to commissioning.
-- Site designer that estimates panel count, system size, yearly units and bill savings
-- Customer, installer, admin and engineer roles across a 14-stage project workflow
- 
-**Built with:** Next.js, TypeScript, Tailwind CSS, Express, Supabase (PostgreSQL), react-konva
-<!-- When public: [View repository](https://github.com/G2005ghosh/Solar-Project) -->
- 
-### SMART: Stock Market Analysis and Research with Time-Series Forecasting
- 
-📈 **Project 2 of 5**
- 
-![LSTM](https://img.shields.io/badge/LSTM-1d4ed8?style=for-the-badge) ![GRU](https://img.shields.io/badge/GRU-1d4ed8?style=for-the-badge) ![ARIMA](https://img.shields.io/badge/ARIMA-1d4ed8?style=for-the-badge) ![ARIMAX](https://img.shields.io/badge/ARIMAX-1d4ed8?style=for-the-badge)
- 
-Studies historical market data and financial news for stock price forecasting.
-- Forecasting with LSTM, GRU, ARIMA and ARIMAX
-- Financial-news sentiment analysis
- 
-<!-- Add the repository link here when public -->
- 
-### Eco-Tracker: Public Property Damage Reporting
- 
-🌿 **Project 3 of 5**
- 
-![React](https://img.shields.io/badge/React-047857?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-047857?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-047857?style=for-the-badge) ![Leaflet](https://img.shields.io/badge/Leaflet-047857?style=for-the-badge)
- 
-A web application where citizens report damaged public property for government review.
-- Complaint submission with location details
-- Reported locations shown on an interactive map
- 
-**Built with:** React, FastAPI (Python), Leaflet
-<!-- When public: [View repository](https://github.com/G2005ghosh/Eco-Tracker) -->
- 
-### AI-Powered Event Management
- 
-📅 **Project 4 of 5**
- 
-![Next.js](https://img.shields.io/badge/Next.js-7e22ce?style=for-the-badge) ![React](https://img.shields.io/badge/React-7e22ce?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7e22ce?style=for-the-badge) ![Prisma](https://img.shields.io/badge/Prisma-7e22ce?style=for-the-badge)
- 
-A platform for planning, organizing and managing events.
-- Recommendations for venues, themes, decor, catering and budget
-- Guest management, scheduling, a live dashboard and an AI assistant chatbot
- 
-**Built with:** Next.js, React, Tailwind CSS, PostgreSQL, Prisma
-<!-- When public: [View repository](https://github.com/G2005ghosh/Event-Management) -->
- 
-### AI-Driven Server Monitoring Dashboard
- 
-🖥️ **Project 5 of 5**
- 
-![Flutter](https://img.shields.io/badge/Flutter-0e7490?style=for-the-badge) ![Dart](https://img.shields.io/badge/Dart-0e7490?style=for-the-badge) ![API Gateway](https://img.shields.io/badge/API%20Gateway-0e7490?style=for-the-badge) ![IAM](https://img.shields.io/badge/IAM-0e7490?style=for-the-badge)
- 
-A dashboard for mobile, tablet and desktop showing live server status, logs and AI insights.
-- AI-driven root-cause analysis on logs, with automatic service restarts
-- Access secured with IAM, API Gateway and HTTPS
- 
-**Built with:** Flutter, Dart
- 
-## Experience
- 
-**Full Stack Development Intern**, Nector Infotel Solution Private Limited
-*May 2026 – July 2026 · Chhattisgarh*
-- Worked on building a survey data collection tool
- 
-## Education
- 
-**B.Tech in Computer Science and Engineering**, Aditya College of Engineering & Technology
-*August 2023 – 2027 (expected) · Andhra Pradesh*
- 
-## Achievements and Activities
- 
-- Solved 300+ competitive programming problems
-- Won 2nd place for a presentation at an EDC event
-- Participated in a hackathon at Amaravati Quantum Valley and in Veda College Fest
-- Created a web page for the VEDA Tech Fest web design event
- 
-## Currently Learning
- 
-- Data Structures and Algorithms in C++
-- Deep Learning and Generative AI
-- Large Language Models and Retrieval-Augmented Generation (RAG)
- 
-## Connect With Me
- 
-[Email](mailto:soubhadraindia@gmail.com) · [GitHub](https://github.com/G2005ghosh)
- 
-<!-- Add when ready:
-· [LinkedIn](YOUR_LINKEDIN_URL) · [CodeChef](YOUR_CODECHEF_URL) · [Resume](YOUR_RESUME_URL)
--->
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=100&section=footer" width="100%" alt="">
- 
+| **Programming Languages** | Python, C++, Java, JavaScript, TypeScript, Dart |
+| **Frontend Development** | HTML, CSS, React.js, Next.js, Tailwind CSS |
+| **Mobile Development** | Flutter |
+| **Backend Development** | Node.js, Express.js, FastAPI |
+| **Databases** | PostgreSQL, MongoDB, Supabase |
+| **ORM** | Prisma |
+| **AI & Machine Learning** | LSTM, GRU, ARIMA, ARIMAX, Time-Series Forecasting, Sentiment Analysis |
+| **Mapping & Visualization** | Leaflet, react-konva |
+| **Tools & Platforms** | Git, GitHub, VS Code |
+| **Other Concepts** | OOP, IAM, API Gateway, HTTPS |
+
+## 🚀 Featured Projects
+
+I enjoy building applications that solve practical problems. Here are five projects I've worked on.
+
+### ☀️ 1. SolarX — Solar Design & Project Management
+
+A solar design and management platform that connects customers with solar businesses, making it easier to plan, design, and manage rooftop solar installations.
+
+**Key Features**
+- Interactive rooftop solar design and panel placement.
+- Estimates panel count, system capacity, yearly electricity generation, and bill savings.
+- Customer, installer, admin, and engineer roles.
+- 14-stage project workflow from enquiry to commissioning.
+
+**Tech Stack:** Next.js, TypeScript, Tailwind CSS, Express.js, Supabase, PostgreSQL, react-konva.
+
+### 📈 2. SMART — Stock Market Analysis & Research with Time-Series Forecasting
+
+A stock market research and forecasting project that combines historical market data with financial news to analyze and predict stock price movements.
+
+**Key Features**
+- Stock price forecasting using LSTM and GRU.
+- Statistical forecasting using ARIMA and ARIMAX.
+- Financial news sentiment analysis (Positive, Negative, Neutral).
+- Model comparison using MAE, RMSE, and MAPE.
+- Dashboard for actual prices, predicted prices, sentiment, and model performance.
+
+**Tech Stack:** Python, LSTM, GRU, ARIMA, ARIMAX, Time-Series Analysis, Sentiment Analysis.
+
+### 🌿 3. Eco-Tracker — Public Property Damage Reporting
+
+A web application designed to help citizens report damaged public infrastructure and allow authorities to review reported issues.
+
+**Key Features**
+- Submit complaints with location details.
+- Display reported locations on an interactive map.
+- Simplifies the process of reporting public property damage.
+
+**Tech Stack:** React.js, FastAPI, Python, Leaflet.
+
+### 📅 4. AI-Powered Event Management
+
+An event management platform designed to simplify event planning with AI-assisted recommendations and centralized management.
+
+**Key Features**
+- AI-based venue, theme, decoration, and catering recommendations.
+- Budget planning and event scheduling.
+- Guest management.
+- Live dashboard and AI assistant chatbot.
+
+**Tech Stack:** Next.js, React.js, Tailwind CSS, PostgreSQL, Prisma.
+
+### 🖥️ 5. AI-Driven Server Monitoring Dashboard
+
+A cross-platform dashboard designed to monitor server health, analyze logs, and provide AI-driven insights.
+
+**Key Features**
+- Live server status and log monitoring.
+- AI-assisted root-cause analysis.
+- Automatic service restart functionality.
+- Secure access using IAM, API Gateway, and HTTPS.
+
+**Tech Stack:** Flutter, Dart, IAM, API Gateway, HTTPS.
+
+---
+
+## 💼 Experience
+
+**Full Stack Development Intern**
+
+Nector Infotel Solution Private Limited
+
+*May 2026 – July 2026 | Chhattisgarh, India*
+
+- Worked on developing a survey data collection tool.
+- Gained practical exposure to full-stack development and application building.
+
+## 🎓 Education
+
+**Bachelor of Technology — Computer Science and Engineering**
+
+Aditya College of Engineering & Technology
+
+*August 2023 – 2027 (Expected) | Andhra Pradesh, India*
+
+## 🏆 Achievements & Activities
+
+- Solved **300+ coding problems** on LeetCode, CodeChef, and HackerRank.
+- Secured **2nd place** in a presentation at an EDC event.
+- Participated in a hackathon at Amaravati Quantum Valley.
+- Participated in Veda College Fest.
+- Created a webpage for the VEDA Tech Fest web design event.
+
+## 📚 Currently Learning
+
+- Data Structures and Algorithms using C++.
+- Deep Learning and Generative AI.
+- Large Language Models (LLMs).
+- Retrieval-Augmented Generation (RAG).
+- Building practical AI-powered applications.
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, learning about new technologies, and exploring opportunities to collaborate.
+
+- **Email:** [soubhadraindia@gmail.com](mailto:soubhadraindia@gmail.com)
+- **GitHub:** [github.com/G2005ghosh](https://github.com/G2005ghosh)
+- **Location:** Andhra Pradesh, India
+
+<!-- Add verified LinkedIn, coding profile, and resume URLs here when available. -->
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile!
+
+*Always learning. Always building. Always improving.*
+
+</div>
